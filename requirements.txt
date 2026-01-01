@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+python-dotenv
+music21
+requests
+pydantic
+pydantic-settings
+google-generativeai
+langchain
+langchain-google-genai
+opencv-python-headless
+Pillow
+python-docx
